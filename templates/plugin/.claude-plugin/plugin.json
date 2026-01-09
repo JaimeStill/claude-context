@@ -1,0 +1,13 @@
+{
+  "name": "plugin-name",
+  "description": "What this plugin provides",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  },
+  "keywords": ["keyword1", "keyword2"],
+  "homepage": "https://github.com/user/plugin",
+  "repository": "https://github.com/user/plugin",
+  "license": "MIT"
+}

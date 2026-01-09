@@ -1,0 +1,12 @@
+{
+  "name": "go-development",
+  "description": "Go development principles, patterns, and best practices for libraries, APIs, and services",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jaime Still"
+  },
+  "keywords": ["go", "golang", "api", "library", "testing", "containers", "development"],
+  "homepage": "https://github.com/JaimeStill/claude-context",
+  "repository": "https://github.com/JaimeStill/claude-context",
+  "license": "MIT"
+}
